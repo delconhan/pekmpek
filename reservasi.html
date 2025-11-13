@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservasi Meja - PEMPEK RINANOSE</title>
+    <link rel="stylesheet" href="style-contact.css"> 
+</head>
+<body>
+
+    <header class="top-bar">
+        <div class="header-logo">
+            <a href="beranda.html"><h1>PEMPEK RINANOSE</h1></a>
+        </div>
+        <nav class="header-nav">
+            <ul>
+                <li><a href="beranda.html">Beranda</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="galeri.html">Galeri</a></li>
+                <li><a href="promo.html">Promo</a></li>
+                <li><a href="kontak.html">Kontak</a></li>
+            </ul>
+            <a href="reservasi.html" class="btn-reservasi active-btn">Reservation</a>
+        </nav>
+    </header>
+
+    <main class="container-reservasi">
+        
+        <section class="reservation-section">
+            <div class="reservation-form-block">
+                <h2 class="section-title">Pesan Meja Anda Sekarang</h2>
+                <p class="description-reservasi">
+                    Isi detail di bawah ini untuk memesan meja di Pempek Rinanose. Kami akan segera menghubungi Anda untuk konfirmasi.
+                </p>
+                
+                <form action="#" method="POST" class="reservation-form">
+                    
+                    <div class="form-group-flex">
+                        <div class="form-group-half">
+                            <label for="res-name">Nama Lengkap</label>
+                            <input type="text" id="res-name" name="name" required>
+                        </div>
+                        <div class="form-group-half">
+                            <label for="res-phone">Nomor Telepon</label>
+                            <input type="tel" id="res-phone" name="phone" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group-flex">
+                        <div class="form-group-third">
+                            <label for="res-date">Tanggal</label>
+                            <input type="date" id="res-date" name="date" required>
+                        </div>
+                        <div class="form-group-third">
+                            <label for="res-time">Waktu</label>
+                            <input type="time" id="res-time" name="time" required>
+                        </div>
+                        <div class="form-group-third">
+                            <label for="res-pax">Jumlah Orang</label>
+                            <input type="number" id="res-pax" name="pax" min="1" max="20" placeholder="Min 1" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group-full">
+                        <label for="res-email">Email (Opsional)</label>
+                        <input type="email" id="res-email" name="email">
+                    </div>
+
+                    <div class="form-group-full">
+                        <label for="res-notes">Catatan Khusus (Misal: Ulang Tahun, Kursi Roda)</label>
+                        <textarea id="res-notes" name="notes" rows="3" placeholder="Jika ada permintaan khusus..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-send">Konfirmasi Reservasi</button>
+                    
+                </form>
+            </div>
+            
+            <div class="reservation-info-block">
+                <h3>Jam & Syarat Reservasi</h3>
+                <div class="info-detail">
+                    <h4>Jam Tersedia</h4>
+                    <p>Selasa - Minggu: 10:00 - 21:00 WIB</p>
+                </div>
+                
+                <div class="info-detail">
+                    <h4>Syarat Umum</h4>
+                    <ul>
+                        <li>Reservasi hanya berlaku setelah ada konfirmasi dari pihak restoran.</li>
+                        <li>Toleransi keterlambatan adalah 15 menit.</li>
+                        <li>Untuk rombongan di atas 10 orang, silakan hubungi WhatsApp kami langsung.</li>
+                    </ul>
+                </div>
+                
+                <a href="kontak.html" class="btn-whatsapp">Hubungi Via WhatsApp</a>
+            </div>
+            
+        </section>
+
+    </main>
+
+    <footer class="main-footer-contact">
+        <div class="footer-content">
+            <div class="footer-item">
+                <h4 class="open-title">Pempek Panas! 😋</h4>
+                <p>"Rasakan kenikmatan pempek gurih dan cuko asam pedas yang bikin nagih!"</p>
+            </div>
+            <div class="footer-item">
+                <h4 class="open-title">Jam Operasional</h4>
+                <p>Selasa - Minggu: 10:00-22:00 WIB</p>
+            </div>
+            <div class="footer-item">
+                <h4 class="open-title">Dapatkan Info Promo:</h4>
+                <input type="email" placeholder="Masukkan email Anda">
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

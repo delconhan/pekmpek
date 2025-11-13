@@ -1,0 +1,918 @@
+/* Styling Umum */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3, h4, p, ul {
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* --- HEADER / TOP BAR --- */
+.top-bar {
+    background-color: #000;
+    color: white;
+    padding: 10px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #333;
+}
+
+.header-logo {
+    /* Ganti dengan styling untuk logo jika ada */
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.header-nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    margin-right: 20px;
+}
+
+.header-nav a {
+    color: white;
+    padding: 5px 0;
+    transition: color 0.3s;
+}
+
+.header-nav a:hover, .header-nav a.active {
+    color: #ffc107; /* Kuning aksen */
+}
+
+.header-nav {
+    display: flex;
+    align-items: center;
+}
+
+.btn-reservasi {
+    background-color: #ffc107; /* Kuning aksen */
+    color: #000;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+.btn-reservasi:hover {
+    background-color: #e0a800;
+}
+
+
+/* --- 2. CONTACT SECTION (BG Hitam) --- */
+.contact-section {
+    background-color: #000; /* Hitam */
+    color: white;
+    padding: 50px 0;
+    position: relative;
+    /* Pola background akan diatur di pattern-placeholder.css */
+}
+
+.contact-container {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    gap: 50px;
+    max-width: 1200px;
+    z-index: 10;
+    position: relative;
+}
+
+.info-block {
+    flex: 1;
+}
+
+.form-block {
+    flex: 1;
+}
+
+.section-title {
+    color: #ffc107; /* Kuning */
+    font-size: 2.5em;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.info-block .description {
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.contact-detail {
+    margin-bottom: 15px;
+}
+
+.contact-detail .label {
+    font-size: 0.8em;
+    color: #bbb;
+    margin-bottom: 3px;
+}
+
+.contact-detail a {
+    color: white;
+    text-decoration: underline;
+}
+
+.btn-whatsapp {
+    display: inline-block;
+    background-color: #25D366; /* Hijau WhatsApp */
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: opacity 0.3s;
+}
+.btn-whatsapp:hover {
+    opacity: 0.9;
+}
+
+
+/* Styling Formulir */
+.contact-form label {
+    display: block;
+    font-size: 0.9em;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    color: #ffc107; /* Kuning */
+}
+
+.contact-form input, 
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    background-color: #222;
+    border: 1px solid #444;
+    color: white;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 1em;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.btn-send {
+    background-color: #ffc107; /* Kuning */
+    color: #000;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 5px;
+    margin-top: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+.btn-send:hover {
+    background-color: #e0a800;
+}
+
+
+/* --- 3. LOCATION SECTION (BG Kuning) --- */
+.location-section {
+    background-color: #ffc107; /* Kuning cerah */
+    color: #000;
+    padding: 50px 0;
+}
+
+.location-container {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    gap: 50px;
+    max-width: 1200px;
+}
+
+.location-info {
+    flex: 1;
+}
+
+.map-block {
+    flex: 1;
+}
+
+.location-info .section-title {
+    color: #000;
+    margin-bottom: 10px;
+}
+
+.location-info .description {
+    font-style: italic;
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+.location-detail {
+    margin-bottom: 20px;
+}
+
+.detail-title {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #dc3545; /* Merah sebagai aksen, sesuai gambar */
+    margin-bottom: 5px;
+}
+
+.map-block h3 {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    font-weight: normal;
+}
+
+/* Map iFrame Styling */
+.map-block iframe {
+    width: 100%;
+    height: 350px;
+    border: 3px solid #000; /* Border tebal seperti di gambar */
+    border-radius: 5px;
+}
+
+
+/* --- 4. FOOTER --- */
+.main-footer-contact {
+    background-color: #ffc107;
+    color: #000;
+    padding: 20px 0;
+    border-top: 1px dashed #000;
+}
+
+.footer-content {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+}
+
+.footer-item {
+    flex: 1;
+    padding: 0 10px;
+}
+
+.open-title {
+    font-size: 1.1em;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.footer-item input[type="email"] {
+    padding: 8px;
+    border: 1px solid #000;
+    border-radius: 5px;
+    width: 80%;
+    box-sizing: border-box;
+}
+/* --- Styling Khusus Beranda (Di tambahkan ke style-contact.css) --- */
+
+/* HERO SECTION HOME (Sama seperti contact section, tapi khusus konten hero) */
+.hero-home-section {
+    background-color: #000; 
+    color: white;
+    padding: 100px 0; /* Padding lebih besar untuk Hero */
+    text-align: center;
+    position: relative;
+    /* Jika Anda menggunakan pattern-placeholder.css, pola akan muncul di sini */
+}
+
+.hero-home-section::before {
+    /* Overlay untuk memastikan teks terbaca di atas pola background */
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4); 
+    z-index: 1;
+}
+
+.hero-content-home {
+    width: 70%;
+    margin: 0 auto;
+    max-width: 900px;
+    position: relative;
+    z-index: 2;
+}
+
+.tagline-top {
+    color: #ffc107; /* Kuning */
+    font-size: 1.2em;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.hero-content-home h2 {
+    font-size: 3.5em;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    color: white;
+}
+
+.description-hero {
+    font-size: 1.1em;
+    margin-bottom: 30px;
+    line-height: 1.6;
+    color: #ccc;
+}
+
+.hero-actions a {
+    margin: 0 10px;
+}
+
+/* SPECIAL SECTION (Gaya Mirip Location Section, BG Kuning) */
+.special-section {
+    background-color: #ffc107; 
+    color: #000;
+    padding: 50px 0;
+    text-align: center;
+}
+
+.special-title {
+    color: #000;
+    font-size: 2em;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.special-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    width: 80%;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+.special-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-top: 5px solid #dc3545; /* Aksen merah */
+    text-align: left;
+}
+
+.special-card h3 {
+    color: #000;
+    font-size: 1.4em;
+    margin-bottom: 10px;
+}
+
+.special-card p {
+    color: #555;
+    margin-bottom: 15px;
+    min-height: 40px; /* Jaga tinggi card tetap sama */
+}
+
+/* Menggunakan gaya service-link (dari halaman pelayanan) untuk tombol di sini */
+.special-card .service-link {
+    background-color: #000; /* Tombol hitam di atas kuning */
+    color: white;
+    padding: 8px 15px;
+    border-radius: 4px;
+    font-weight: bold;
+    display: inline-block;
+    transition: background-color 0.3s;
+}
+
+.special-card .service-link:hover {
+    background-color: #333;
+}
+/* --- Styling Khusus Halaman Menu --- */
+
+.container-menu {
+    width: 85%;
+    margin: 0 auto;
+    padding: 40px 0;
+    max-width: 1200px;
+}
+
+.menu-header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 3px solid #ffc107; /* Garis kuning pemisah */
+}
+
+.menu-header h2 {
+    font-size: 2.5em;
+    color: #000;
+    margin-bottom: 10px;
+}
+
+.menu-header p {
+    color: #555;
+    font-size: 1.1em;
+}
+
+.menu-category {
+    margin-bottom: 40px;
+}
+
+.category-title {
+    background-color: #000; /* Latar belakang hitam untuk judul kategori */
+    color: #ffc107; /* Teks kuning */
+    padding: 10px 20px;
+    margin-bottom: 25px;
+    font-size: 1.6em;
+    border-radius: 5px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.menu-items-grid {
+    display: grid;
+    /* Atur 2 kolom untuk kategori besar, dan 3-4 kolom untuk kategori kecil, tergantung ukuran layar */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.menu-item {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.menu-item:hover {
+    transform: translateY(-5px);
+}
+
+.menu-image-placeholder {
+    width: 100%;
+    height: 180px;
+    background-color: #f0f0f0; /* Placeholder abu-abu terang */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    color: #999;
+    /* Ganti background-color dengan background-image: url('url_gambar.jpg'); */
+}
+
+.menu-details {
+    padding: 15px;
+}
+
+.menu-details h4 {
+    color: #000;
+    font-size: 1.3em;
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+.description-item {
+    color: #555;
+    font-size: 0.9em;
+    margin-bottom: 10px;
+    min-height: 40px;
+}
+
+.price {
+    display: block;
+    font-size: 1.4em;
+    font-weight: bold;
+    color: #dc3545; /* Merah sebagai warna harga */
+    margin-top: 10px;
+}
+
+.order-action {
+    background-color: #000;
+    color: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 8px;
+    margin-top: 40px;
+}
+
+.order-action p {
+    font-size: 1.3em;
+    margin-bottom: 20px;
+}
+/* Menggunakan btn-reservasi untuk tombol di sini */
+.order-action .btn-reservasi {
+    background-color: #ffc107;
+    color: #000;
+    padding: 12px 30px;
+}
+/* --- Styling Khusus Halaman Galeri --- */
+
+.container-galeri {
+    width: 90%; /* Lebih lebar untuk galeri */
+    margin: 0 auto;
+    padding: 40px 0;
+    max-width: 1400px;
+}
+
+/* Menggunakan kembali styling menu-header */
+.menu-header { 
+    text-align: center;
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 3px solid #ffc107;
+}
+
+.gallery-category {
+    margin-bottom: 40px;
+}
+
+/* Menggunakan kembali styling category-title dari menu.html */
+.category-title { 
+    background-color: #000; 
+    color: #ffc107; 
+    padding: 10px 20px;
+    margin-bottom: 25px;
+    font-size: 1.6em;
+    border-radius: 5px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.gallery-grid {
+    display: grid;
+    /* Membuat grid 3 kolom yang responsif */
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 20px;
+}
+
+.gallery-item {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.gallery-item:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.gallery-image {
+    width: 100%;
+    height: 250px; /* Tinggi tetap untuk semua gambar */
+    object-fit: cover; /* Memastikan gambar menutupi area tanpa terdistorsi */
+    display: block;
+}
+
+.gallery-caption {
+    padding: 10px 15px;
+    background-color: #f8f8f8;
+    color: #555;
+    font-size: 0.9em;
+    text-align: center;
+}
+/* --- Styling Khusus Halaman Promo --- */
+
+.container-promo {
+    width: 85%;
+    margin: 0 auto;
+    padding: 40px 0;
+    max-width: 1200px;
+}
+
+/* Menggunakan kembali styling menu-header */
+.menu-header { 
+    text-align: center;
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 3px solid #ffc107;
+}
+
+/* Main Promo Banner */
+.main-promo-banner {
+    position: relative;
+    margin-bottom: 40px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+.banner-image {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+}
+
+.banner-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6); /* Overlay gelap agar teks menonjol */
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.banner-overlay h3 {
+    font-size: 2.5em;
+    color: #ffc107; /* Kuning cerah */
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.banner-overlay p {
+    font-size: 1.2em;
+    margin-bottom: 25px;
+}
+
+/* Promo List Grid */
+.promo-list-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.promo-card {
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-top: 4px solid #dc3545; /* Aksen merah */
+    transition: transform 0.3s;
+}
+
+.promo-card:hover {
+    transform: translateY(-3px);
+}
+
+.promo-image-placeholder {
+    width: 100%;
+    height: 150px;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    color: #999;
+}
+
+.promo-black-bg {
+    background-color: #000;
+}
+
+.promo-details {
+    padding: 15px;
+}
+
+.promo-details h4 {
+    color: #000;
+    font-size: 1.2em;
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+.promo-description {
+    color: #555;
+    font-size: 0.9em;
+    margin-bottom: 10px;
+    min-height: 40px;
+}
+
+.promo-price {
+    display: block;
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #000; /* Hitam sebagai harga/status promo */
+    margin-bottom: 10px;
+}
+
+.promo-action-link {
+    display: inline-block;
+    color: #dc3545; /* Merah */
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.promo-action-link:hover {
+    color: #a00;
+}
+/* --- Styling Khusus Halaman Reservasi --- */
+
+.container-reservasi {
+    width: 85%;
+    margin: 0 auto;
+    padding: 40px 0;
+    max-width: 1200px;
+}
+
+.reservation-section {
+    display: flex;
+    gap: 30px;
+    background-color: #000;
+    padding: 40px;
+    border-radius: 10px;
+}
+
+.reservation-form-block {
+    flex: 2; /* Formulir lebih besar */
+    color: white;
+}
+
+.reservation-info-block {
+    flex: 1; /* Info lebih kecil */
+    background-color: #ffc107; /* Kuning */
+    padding: 30px;
+    border-radius: 8px;
+    color: #000;
+}
+
+.reservation-info-block h3 {
+    color: #dc3545; /* Merah */
+    border-bottom: 2px dashed #000;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.description-reservasi {
+    margin-bottom: 20px;
+    color: #ccc;
+}
+
+/* Menggunakan kembali form styling dari contact.html, tetapi dengan layout yang fleksibel */
+.reservation-form label {
+    color: #ffc107;
+}
+
+.form-group-flex {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 15px;
+}
+
+.form-group-half {
+    flex: 1;
+}
+
+.form-group-third {
+    flex: 1;
+}
+
+.form-group-full {
+    margin-bottom: 15px;
+}
+
+.reservation-form input, 
+.reservation-form textarea {
+    width: 100%;
+    padding: 10px;
+    background-color: #222;
+    border: 1px solid #444;
+    color: white;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.reservation-info-block .info-detail {
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #000;
+}
+
+.reservation-info-block h4 {
+    font-size: 1.1em;
+    margin-bottom: 5px;
+}
+
+.reservation-info-block ul {
+    margin-left: 20px;
+    font-size: 0.9em;
+}
+
+/* Styling untuk menandai tombol reservasi aktif di header */
+.header-nav .btn-reservasi.active-btn {
+    background-color: #e0a800; /* Warna kuning yang sedikit lebih gelap */
+}
+/* --- Styling Khusus Halaman Kontak Sederhana (kontak-simple.html) --- */
+
+.container-kontak-simple {
+    width: 80%;
+    margin: 0 auto;
+    padding: 50px 0;
+    max-width: 1000px;
+}
+
+.contact-simple-section {
+    background-color: #000;
+    color: white;
+    padding: 40px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.contact-simple-section .section-title {
+    color: #ffc107;
+    margin-bottom: 10px;
+    font-size: 2.5em;
+}
+
+.description-simple {
+    margin-bottom: 30px;
+    color: #ccc;
+}
+
+.contact-details-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.contact-card {
+    background-color: #1a1a1a;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    border-top: 5px solid #dc3545; /* Aksen Merah */
+}
+
+.contact-card .card-title {
+    color: #ffc107; /* Kuning */
+    font-size: 1.4em;
+    margin-bottom: 15px;
+}
+
+.contact-value {
+    font-size: 1.1em;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.wa-text {
+    color: #25D366; /* Hijau WhatsApp */
+}
+
+.contact-link {
+    display: block;
+    padding: 10px 15px;
+    border-radius: 4px;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+}
+
+.call-link {
+    background-color: #dc3545; /* Merah */
+    color: white;
+}
+.call-link:hover {
+    background-color: #c82333;
+}
+
+.whatsapp-link {
+    background-color: #25D366; /* Hijau WA */
+    color: white;
+}
+.whatsapp-link:hover {
+    background-color: #1eaf53;
+}
+
+.email-link {
+    background-color: #ffc107; /* Kuning */
+    color: #000;
+}
+.email-link:hover {
+    background-color: #e0a800;
+}
+/* Pastikan menu-image-placeholder tidak lagi menampilkan teks placeholder */
+.menu-image-placeholder {
+    width: 100%;
+    height: 180px; /* Tinggi yang ditetapkan sebelumnya */
+    /* Hapus atau komentari background-color dan pengaturan teks di sini */
+    background-color: transparent; 
+    /* display: flex; *//* Jika Anda tidak menggunakan gambar, ini harus ada. Jika menggunakan gambar, cukup pakai img: */
+    justify-content: center;
+    align-items: center;
+    overflow: hidden; /* Penting untuk menjaga gambar tetap di dalam batas */
+}
+
+/* Gaya untuk tag <img> yang baru dimasukkan */
+.menu-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ini memastikan gambar menutupi area 180px tanpa terdistorsi */
+    display: block;
+}
